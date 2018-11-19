@@ -7,8 +7,8 @@
 ***
 
 ### 목차
-* 인트로 페이지
-* 설계 구상
+* [인트로 페이지](https://github.com/KimYC1223/KAU_HW_2018/wiki)
+* [설계 구상](https://github.com/KimYC1223/KAU_HW_2018/wiki/%EC%84%A4%EA%B3%84-%EA%B5%AC%EC%83%81)
 
 ***
 ### 주제
