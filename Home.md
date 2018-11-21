@@ -10,6 +10,7 @@
 * [인트로 페이지](https://github.com/KimYC1223/KAU_HW_2018/wiki)
 * [설계 구상](https://github.com/KimYC1223/KAU_HW_2018/wiki/%EC%84%A4%EA%B3%84-%EA%B5%AC%EC%83%81)
 * [1차 설계 보고서](https://docs.google.com/document/d/1IeziIMAUpHRamWqDd9RJulJZECYwCsv7B4q4vper5i4/edit?usp=sharing)
+* [회의록 #1](https://docs.google.com/document/d/1_IOEhCejL1H4feS2lfN3uh_svhE7D3-NGIDvo_U_Ejk/edit?usp=sharing)
 
 ***
 ### 주제
