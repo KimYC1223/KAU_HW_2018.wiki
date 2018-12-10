@@ -13,7 +13,7 @@
 
 * [1차 설계 보고서](https://docs.google.com/document/d/1IeziIMAUpHRamWqDd9RJulJZECYwCsv7B4q4vper5i4/edit?usp=sharing)
 * [회의록 #1](https://docs.google.com/document/d/1_IOEhCejL1H4feS2lfN3uh_svhE7D3-NGIDvo_U_Ejk/edit?usp=sharing)
-
+* [최종 설계 보고서](https://docs.google.com/document/d/1KtjfvRIkFoQ65lbD0xpDLbpnWic0ljpjdskC9-0ilvI/edit?usp=sharing)
 ***
 ### 주제
 DE1_SOC 보드를 이용한 원격 전원제어장치
